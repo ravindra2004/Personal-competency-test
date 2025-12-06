@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personal Competency — Assessment</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page">
+
+    <header class="hero">
+      <div class="hero-inner">
+        <h1>Personal Competency Assessment</h1>
+      </div>
+    </header>
+
+    <section class="container">
+      <form id="testForm" class="form-block" novalidate>
+        <div id="questions"></div>
+
+        <div class="actions">
+          <button id="submitBtn" class="btn primary" type="submit" disabled>
+            Submit & Evaluate
+          </button>
+          <button id="restartBtn" class="btn ghost" type="button">
+            Restart
+          </button>
+        </div>
+      </form>
+
+      <aside id="resultsPanel" class="results hidden">
+        <div class="result-card">
+          <div class="result-left">
+            <h2 id="scoreText">Score: —</h2>
+            <p id="interpretText" class="interpret">—</p>
+            <div id="advice" class="advice"></div>
+          </div>
+
+          <div class="result-right">
+            <canvas id="donutChart" width="260" height="260"></canvas>
+            <p class="small muted">Percentage of max score (25)</p>
+          </div>
+        </div>
+
+        <div class="suggestions">
+          <h3>Suggestions & Next Steps</h3>
+          <ul id="suggestionList"></ul>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
